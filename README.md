@@ -16,5 +16,6 @@ python -m pip install -e ".[github,crypto]"
 python -m unittest discover -s tests -v
 ```
 
-GitHub tests are simulated; publication against a real repository remains
-unverified. Supply credentials at runtime, never in code or Git.
+Unit tests simulate GitHub. Synthetic publish, recovery and conflict-retry
+checks passed on a temporary private branch; no production data was tested.
+Supply credentials at runtime, never in code or Git.
